@@ -4,3 +4,4 @@
 - 🛡️ Aspiring Cybersecurity & Network Security Specialist
 - 💻 Currently studying Web Programming
 - 📍 Gaza, Palestine
+- 📫 Reach me: mjajambo@smail.ucas.edu.ps
