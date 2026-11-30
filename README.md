@@ -1,7 +1,7 @@
-# Hi there, I'm Mahmoud Jalambo 👋
+# Mahmoud Jalambo
 
-- 🎓 Information Security Engineering student at UCAS
-- 🛡️ Aspiring Cybersecurity & Network Security Specialist
-- 💻 Currently studying Web Programming
-- 📍 Gaza, Palestine
-- 📫 Reach me: mjajambo@smail.ucas.edu.ps
+- Information Security Engineering student at UCAS
+- Aspiring Cybersecurity & Network Security Specialist
+- Currently studying Web Programming
+- Gaza, Palestine
+- Contact: mjajambo@smail.ucas.edu.ps
